@@ -423,7 +423,7 @@ export default function App() {
             }}
           >
             <a
-              href="https://play.google.com/store/apps"
+              href="https://play.google.com/store/apps/details?id=com.alwakeel.goldbank"
               target="_blank"
               rel="noreferrer"
               style={{
