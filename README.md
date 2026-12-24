@@ -1,75 +1,66 @@
-# React + TypeScript + Vite
+# Al-Wakeel Gold Bank — Official Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The official public landing page for **Al-Wakeel Jewelry – Gold Bank (مجوهرات الوكيل – بنك الذهب)** in Taiz, Yemen. Designed to introduce the mobile application, provide direct **Google Play** download access, and host the app's privacy policy.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+* **App Showcase & Download CTA:** Highlights the **Al-Wakeel Gold Bank** mobile app (`com.alwakeel.goldbank`) with direct links to download on Google Play.
+* **Brand Identity & Responsive Layout:** Updated brand logo and smooth, responsive design optimized for both mobile and desktop screens.
+* **Privacy Policy Page:** Hosts the official privacy policy required for Google Play Store compliance.
+* **Fast Static Deployment:** Built with Vite and deployed on **Vercel**.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+* **Framework:** React + TypeScript
+* **Build Tool:** Vite (`vite.config.ts`)
+* **Styling:** CSS / HTML
+* **Linting:** ESLint (`eslint.config.js`)
+* **Hosting:** Vercel (configured with `.npmrc` legacy peer deps support)
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Repository Structure
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```text
+Al-Wakeel-Landing-Page/
+├── public/                 # Static assets & brand logo
+├── src/                    # React & TypeScript source code
+├── index.html              # Entry point & metadata
+├── .npmrc                  # Vercel build configuration
+├── eslint.config.js        # ESLint rules
+├── package.json            # Dependencies & scripts
+├── tsconfig.json           # TypeScript configuration
+└── vite.config.ts          # Vite configuration
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Getting Started
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+# Install dependencies
+npm install
 
+# Run the local development server
+npm run dev
+
+# Build for production
+npm run build
 ```
+
+---
+
+## Related Projects
+
+* **Al-Wakeel Gold Bank Mobile App** (`com.alwakeel.goldbank`) — React Native / Expo mobile application *(Private Repository, live on Google Play)*
+* **Al-Wakeel Admin Dashboard** — React / Supabase management portal *(Private Repository)*
+
+---
+
+## Author
+
+**Samaa Galal Al-Shargabi** — Computer Science Student & Mobile/Web Developer
